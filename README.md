@@ -5,7 +5,7 @@
 </p>
 
 ### About Me
-I'm a Software Engineering student at ITMO University. I love building real projects and solving problems through code. Currently focused on backend development and learning new technologies.
+I'm a Software Engineering student at ITMO University. I love building real projects and solving problems. Currently focused on backend development and learning new technologies.
 
 ### What I Do
 - **C# Development**: Creating web and desktop apps with .NET
@@ -14,7 +14,7 @@ I'm a Software Engineering student at ITMO University. I love building real proj
 - **Frontend**: Building interfaces with HTML, CSS, JavaScript
 
 <p align="center">
-  <a href="https://t.me/Underfnd"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" /></a>
+  <a href="https://t.me/sDenissss"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" /></a>
 </p>
 
 ---
@@ -43,15 +43,9 @@ I'm a Software Engineering student at ITMO University. I love building real proj
         <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer">
           <img src="Icons/dotnet.svg" alt=".NET" width="26" height="26" />
         </a>&nbsp;
-        <!-- <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-          <img src="Icons/nodejs.svg" alt="Node.js" width="26" height="26" />
-        </a>&nbsp; -->
         <a href="https://www.java.com/" target="_blank" rel="noreferrer">
           <img src="Icons/java.svg" alt="Java" width="26" height="26" />
         </a>&nbsp;
-        <!-- <a href="https://learn.microsoft.com/ru-ru/dotnet/csharp/" target="_blank" rel="noreferrer">
-          <img src="Icons/csharp.svg" alt="C#" width="26" height="26" />
-        </a>&nbsp; -->
         <a href="https://dotnet.microsoft.com/en-us/apps/aspnet" target="_blank" rel="noreferrer">
           <img src="Icons/aspnetcore.png" alt="Asp .NET Core" width="50" height="26" />
         </a>&nbsp;
@@ -88,6 +82,9 @@ I'm a Software Engineering student at ITMO University. I love building real proj
         </a>&nbsp;
         <a href="https://visualstudio.microsoft.com/" target="_blank" rel="noreferrer">
           <img src="Icons/vs.svg" alt="Visual Studio" width="26" height="26" />
+        </a>&nbsp;
+        <a href="https://www.postman.com/" target="_blank" rel="noreferrer">
+          <img src="Icons/postman.png" alt="Postman" width="26" height="26" />
         </a>&nbsp;
       </td>
     </tr>
@@ -144,6 +141,23 @@ I'm a Software Engineering student at ITMO University. I love building real proj
         </a>&nbsp; -->
       </td>
     </tr>
+    <tr>
+      <td align=center><b>What I exploring?</b></td>
+      <td>
+        <a>
+          <img src="Icons/redis.svg" alt="Redis" width="26" height="26" />
+        </a>&nbsp;
+        <a>
+          <img src="Icons/elasticsearch.svg" alt="Elastic search" width="26" height="26" />
+        </a>&nbsp;
+        <a>
+          <img src="Icons/apachekafka-dark.png" alt="Kafka" width="26" height="26" />
+        </a>&nbsp;
+        <a>
+          <img src="Icons/rabbitmq.svg" alt="Rabbit MQ" width="26" height="26" />
+        </a>&nbsp;
+      </td>
+    </tr>
     <!-- <tr>
       <td align=center><b>Currently Exploring</b></td>
       <td style="width:290px">
@@ -165,28 +179,18 @@ I'm a Software Engineering student at ITMO University. I love building real proj
 </div>
 
 ### 📊 GitHub Stats & Languages
-<div style="display: flex; align-items: center; justify-content: space-between;">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Underfnd&show_icons=true&theme=gotham" width="395px" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Underfnd&layout=compact&theme=gotham" />
-      </td>
-    </tr>
-  </table>
-</div>
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Undefned&theme=radical)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Undefned&theme=radical)
 
 
-<a href="https://github.com/Underfnd/github-profile-trophy"><h2>🏆 Github Profile Trophy</h2></a>
+<!-- <a href="https://github.com/Undefned/github-profile-trophy"><h2>🏆 Github Profile Trophy</h2></a>
 <div style="display: flex; align-items: center; gap: 20px;">
-  <a href="https://github.com/Underfnd/github-profile-trophy">
-    <img width=800 src="https://github-profile-trophy.vercel.app/?username=Underfnd&theme=matrix"/>
+  <a href="https://github.com/Undefned/github-profile-trophy">
+    <img width=800 src="https://github-profile-trophy.vercel.app/?username=Undefned&theme=matrix"/>
   </a>
-  <!-- <img src="Icons/hacker-cat.gif" height="92"/> -->
-</div>
+  <img src="Icons/hacker-cat.gif" height="92"/>
+</div> -->
 
-<img src="Icons/catandgirlwithbeer.gif" width="800"/>
+<img src="Icons/catandgirlwithbeer.gif" width="680"/>
 
 ---
