@@ -19,17 +19,17 @@ Software Engineering student at ITMO University. I mostly write backends in C#/.
 
 ### 🚀 A few projects I've made
 
-- [🎬 **`GoydaGram`**](https://github.com/Undefned/GoydaGram) — video hosting platform on microservices: .NET 8 (YARP gateway, EF Core, MediatR, FFmpeg, MinIO), Go (Gin, MongoDB, Redis), Python (FastAPI, Elasticsearch), PostgreSQL, RabbitMQ, Docker Compose, Prometheus + Grafana. I was the architect, backend and DevOps engineer on the team.
-- [🍽️ **`Restaurant Booking`**](https://github.com/Nillkiga/ITMO-ACS-Backend-2026-project) — microservice booking system (ITMO ACS Backend 2026): 4 Node.js/TypeScript services + API gateway, database-per-service on PostgreSQL, RabbitMQ events, deployed to Kubernetes (k3d) with Ansible, monitored with Prometheus/Grafana/Loki and load-tested with k6.
-- [💬 **`LinkUp`**](https://github.com/Undefned/LinkUp) — real-time messenger with registration, email confirmation, chats by unique usernames and live messaging over SignalR; ASP.NET Core Web API, EF Core + PostgreSQL, MediatR (CQRS), JWT, plus a lightweight JS frontend.
-- [🃏 **`Schnapsen_game`**](https://github.com/Undefned/Schnapsen_game) — browser card game "Schnapsen 66" where the whole game logic lives in PostgreSQL PL/pgSQL functions over JSONB; .NET 10 Minimal API (Npgsql, Swagger) and a React + TypeScript + Vite frontend as thin clients, all in Docker Compose.
-- [📌 **`ITMO-PIN-desk`**](https://github.com/Undefned/ITMO-PIN-desk) — team project: a system for managing grades, consultations and communication between students and teachers. Backend on Spring Boot: Spring Security + JWT, controllers/services/repositories, Spring Data JPA + PostgreSQL, Flyway migrations; implemented the consultation, gradebook and general chat modules.
-- [💰 **`moneytrack`**](https://github.com/Undefned/moneytrack) — team project: personal finance tracker. REST API on FastAPI with JWT (bcrypt), modular structure (models, schemas, endpoints), Swagger/OpenAPI, PostgreSQL with migrations, analytics (income/expense summary, category stats, timeline), 35+ unit tests with pytest, Docker + Docker Compose for FastAPI + PostgreSQL.
-- [📈 **`BulbaInvest`**](https://github.com/Undefned/BulbaInvest) — Android investment app in Kotlin + Jetpack Compose (MVVM): Retrofit/OkHttp integration with REST API, WebSocket for real-time quotes, email-code auth, DataStore sessions + JWT; portfolio, order book, price charts and P2P trading screens.
-- [🗂️ **`FolderFusion`**](https://github.com/Undefned/FolderFusion) — WPF + CLI tool on .NET 10 that recursively scans a project, filters files by rules and packs their contents into a single report (handy for feeding a codebase to an LLM). Shared Core library with its own tests.
-- [🧪 **`Infotecs_test_task_DataProcessor`**](https://github.com/Undefned/Infotecs_test_task_DataProcessor) — WebAPI for CSV time-series processing: Clean Architecture, CQRS via MediatR, EF Core + PostgreSQL (Npgsql), FluentValidation, Serilog, xUnit + FluentAssertions + Moq, Docker Compose.
-- [🚗 **`AvtoAnalytics`**](https://github.com/Undefned/AvtoAnalytics) — course work: Spring Boot 3 (Java 21, Spring Security, JPA, JWT) backend + web frontend, served through Nginx in Docker Compose.
-- [🎮 **`Angry-garden`**](https://github.com/Undefned/Angry-garden) — VR game in Unity (URP, XR Interaction Toolkit, OpenXR, Input System) with C# scripts.
+- [🎬 **`GoydaGram`**](https://github.com/Undefned/GoydaGram) — video hosting platform: users upload videos, the service transcodes them to adaptive quality, builds a personalized feed, and supports likes, comments, subscriptions and search. I was the architect, backend and DevOps engineer on the team.
+- [🍽️ **`Restaurant Booking`**](https://github.com/Nillkiga/ITMO-ACS-Backend-2026-project) — service for booking tables in restaurants: guests find restaurants, browse menus and available tables, make and cancel reservations, and leave reviews; restaurants manage their profile, menu and bookings.
+- [💬 **`LinkUp`**](https://github.com/Undefned/LinkUp) — real-time messenger: registration with email confirmation, chats by unique usernames and instant message delivery.
+- [🃏 **`Schnapsen_game`**](https://github.com/Undefned/Schnapsen_game) — browser version of the card game "Schnapsen 66" with registration, a lobby, invitations, rounds, scoring and a full match flow.
+- [📌 **`ITMO-PIN-desk`**](https://github.com/Undefned/ITMO-PIN-desk) — team project: a system for students and teachers with a gradebook, consultations and a general chat.
+- [💰 **`moneytrack`**](https://github.com/Undefned/moneytrack) — team project: a personal finance tracker for recording income and expenses, with category statistics, summaries and a spending timeline.
+- [📈 **`BulbaInvest`**](https://github.com/Undefned/BulbaInvest) — Android app for an investment platform: portfolio, order book, price charts, live quotes and P2P trading.
+- [🗂️ **`FolderFusion`**](https://github.com/Undefned/FolderFusion) — desktop and console tool that scans a project folder, filters files by rules and packs their text contents into a single report file (handy for feeding a codebase to an LLM).
+- [🧪 **`Infotecs_test_task_DataProcessor`**](https://github.com/Undefned/Infotecs_test_task_DataProcessor) — test task for Infotecs: a web service that accepts CSV files with time series, validates them, calculates aggregates and lets you query the results with filters and pagination.
+- [🚗 **`AvtoAnalytics`**](https://github.com/Undefned/AvtoAnalytics) — course work: a web service for choosing and comparing cars, with a catalogue, comparison, listings for sale and user profiles.
+- [🎮 **`Angry-garden`**](https://github.com/Undefned/Angry-garden) — VR game.
 
 ---
 
