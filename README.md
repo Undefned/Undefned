@@ -14,15 +14,7 @@
 
 ### About Me
 
-Software Engineering student at ITMO University. I mostly write backends in C#/.NET, and I know my way around architecture — Clean Architecture, CQRS, microservices, API gateways, databases and messaging. I like taking a project all the way from architecture and code to Docker, deployment and monitoring.
-
-### What I Do
-- **Backend**: ASP.NET Core (Web API, Minimal API), EF Core, MediatR (CQRS), SignalR, JWT; Node.js/TypeScript with Express and TypeORM — microservices, API Gateway (YARP), Clean Architecture
-- **Infra & DevOps**: Docker & Docker Compose, Kubernetes (k3d, Kustomize, HPA, StatefulSet), Ansible, Nginx, Linux, GitHub Actions
-- **Data & Messaging**: PostgreSQL (PL/pgSQL, JSONB), MongoDB, Redis, SQLite, Elasticsearch, RabbitMQ, MinIO
-- **Observability & Load**: Prometheus, Grafana, Loki, Promtail, node-exporter, cAdvisor, blackbox-exporter, Grafana k6, Apache JMeter
-- **Frontend**: Vue 3 (Vite, Vue Router, Pinia), React + TypeScript, Bootstrap, Axios, HTML/CSS/JS
-- **Also**: Java (Spring Boot, Spring Security, Flyway), Python (FastAPI, pytest, PyTorch, Hugging Face Transformers), Go (Gin); Kotlin + Jetpack Compose for Android; Unity (C#) for VR/game projects
+Software Engineering student at ITMO University. I mostly write backends in C#/.NET, and I know my way around architecture — Clean Architecture, CQRS, microservices, API gateways, databases and messaging. I like taking a project all the way from architecture and code to Docker, deployment and monitoring
 
 ---
 
