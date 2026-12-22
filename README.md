@@ -339,17 +339,6 @@ Software Engineering student at ITMO University. I mostly write backends in C#/.
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Undefned&theme=radical" alt="Top Langs" />
 </p>
 
-<details>
-  <summary><b>👀 view more...</b></summary>
-  <br/>
-  <p align="center">
-    <img src="https://streak-stats.demolab.com?user=Undefned&theme=radical&hide_border=true" alt="GitHub Streak" />
-  </p>
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=Undefned&style=flat-square&abbreviated=true&color=blue" alt="Profile views" />
-  </p>
-</details>
-
 <p align="center">
   <img src="Icons/catandgirlwithbeer.gif" width="680"/>
 </p>
