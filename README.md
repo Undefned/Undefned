@@ -8,7 +8,6 @@
   <tr>
     <td align="center"><a href="https://Undefned.github.io/MyResume/" target="_blank">🌐<br/>Resume</a></td>
     <td align="center"><a href="https://t.me/sDenissss" target="_blank">✈️<br/>@sDenissss</a></td>
-    <td align="center"><a href="mailto:ddenis22072006@gmail.com" target="_blank">📧<br/>Email</a></td>
   </tr>
 </table>
 
